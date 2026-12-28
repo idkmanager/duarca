@@ -49,7 +49,7 @@ Más información en [idkmanager.com/duarca](https://idkmanager.com/duarca/). Si
 
 ## Créditos
 
-Creado por [Alfonso Kuen Arroyo](https://github.com/alfonsokuen), fundador de [IDKMANAGER](https://idkmanager.com/equipo/alfonso-kuen-arroyo/), Quito, Ecuador.
+Creado por [Alfonso Kuen Arroyo](https://github.com/alfonsokuen) e [IDKMANAGER](https://idkmanager.com), Quito, Ecuador.
 
 ## Licencias y marcas
 
