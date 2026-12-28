@@ -47,6 +47,10 @@ Los resultados medidos, lo que falta y los límites conocidos están en [docs/ES
 
 Más información en [idkmanager.com/duarca](https://idkmanager.com/duarca/). Si quieres probarlo o comentar algo, abre un *issue* o escríbenos desde la página.
 
+## Créditos
+
+Creado por [Alfonso Kuen Arroyo](https://github.com/alfonsokuen), fundador de [IDKMANAGER](https://idkmanager.com/equipo/alfonso-kuen-arroyo/), Quito, Ecuador.
+
 ## Licencias y marcas
 
 Las modificaciones de DRBD y del núcleo Linux siguen la licencia GPL-2.0 de esos proyectos. DRBD y LINSTOR son de LINBIT; Proxmox es de
