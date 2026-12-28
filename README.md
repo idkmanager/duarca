@@ -29,9 +29,11 @@ Hay dos caminos en estudio; el detalle está en [docs/ARQUITECTURA.md](docs/ARQU
 
 ## Componentes
 
+Este repositorio recoge la visión, la arquitectura y el estado. El código todavía no es público.
+
 | Repositorio | Qué contiene |
 |---|---|
-| `duarca` | Este: visión, arquitectura y estado |
+| `duarca` | Este |
 | `linstor-nvmf` | Complemento de Proxmox, agente de los servidores y motor de conmutación |
 | `almacen-directo` | Vigilante de nodos y cables, y banco de pruebas de averías |
 | `drbd-parches` | Correcciones a DRBD |
@@ -40,6 +42,10 @@ Hay dos caminos en estudio; el detalle está en [docs/ARQUITECTURA.md](docs/ARQU
 ## Estado
 
 Los resultados medidos, lo que falta y los límites conocidos están en [docs/ESTADO.md](docs/ESTADO.md).
+
+## Contacto
+
+Más información en [idkmanager.com/duarca](https://idkmanager.com/duarca/). Si quieres probarlo o comentar algo, abre un *issue* o escríbenos desde la página.
 
 ## Licencias y marcas
 

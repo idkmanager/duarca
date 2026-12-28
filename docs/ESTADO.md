@@ -4,13 +4,13 @@ Medido en laboratorio con máquinas virtuales: 100 discos repartidos entre tres 
 
 ## Una avería (apagar, congelar, cortar la red o el cable en uso)
 
-- 40 de 40 pruebas sin errores, lecturas viejas ni copias atrasadas.
-- 37 de 40 por debajo de 2 segundos. Las otras tres: 2,02, 2,03 y 2,14 s.
+- 72 de 72 pruebas sin errores, lecturas viejas ni copias atrasadas.
+- 68 de 72 por debajo de 2 segundos. La más larga: 2,14 s.
 
 ## Dos averías seguidas
 
 - Pausa de 3 a 8 segundos.
-- **Abierto:** en 1 de 12 pruebas una escritura ya guardada en las dos copias quedó retenida más de 35 s.
+- **Abierto:** en 1 de 20 pruebas una escritura ya guardada en las dos copias quedó retenida más de 30 s. Hay corrección, en prueba.
 - **Abierto:** una vez, un disco devolvió lecturas distintas de lo confirmado. Sin explicar.
 
 ## Corregido
